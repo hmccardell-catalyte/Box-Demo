@@ -1,0 +1,2 @@
+add stages changes for commits
+we're putting changes on the pallet
