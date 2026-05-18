@@ -1,0 +1,1 @@
+one time command operation to intitialize a directory as a git repository
